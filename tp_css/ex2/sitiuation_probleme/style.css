@@ -4,8 +4,11 @@
 [href^=mailto]{
   color: #7F00FF;
 }
-[href$=.pdf]{
+[href^=guide]{
   color: red;
+}
+[href*="urgence"]{
+  color: yellow;
 }
 
 
