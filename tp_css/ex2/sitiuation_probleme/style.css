@@ -10,6 +10,24 @@
 [href*="urgence"]{
   color: yellow;
 }
+[title]{
+ text-decoration: underline;
+}
+[data-etat~="critique"]{
+  background-color: red;
+}
+[data-etat^="ferme"] {
+  color: #808080;
+}
+[lang|="ar"]{
+  direction: rtl;
+}
+[type="number"]{
+  border: 1px blue solid;
+}
+
+
+
 
 
 
