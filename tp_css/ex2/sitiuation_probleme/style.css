@@ -1,0 +1,12 @@
+[href^=tel]{
+  color: green;
+}
+[href^=mailto]{
+  color: #7F00FF;
+}
+[href$=.pdf]{
+  color: red;
+}
+
+
+
